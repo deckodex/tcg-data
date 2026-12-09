@@ -34,13 +34,14 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Bump patch version for npm snapshot
-        if: steps.diff.outputs.changed == 'true' && secrets.NPM_TOKEN != ''
-        run: npm version patch --no-git-tag-version
-
-      - name: Commit & push updated snapshots
+      - name: Bump patch version & commit snapshots
         if: steps.diff.outputs.changed == 'true'
+        env:
+          HAS_NPM_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
         run: |
+          if [ "$HAS_NPM_TOKEN" = "true" ]; then
+            npm version patch --no-git-tag-version
+          fi
           git config user.name "deckodex-bot"
           git config user.email "bot@deckodex.com"
           git add data/ README.md huggingface/README.md package.json package-lock.json
@@ -48,25 +49,38 @@ jobs:
           git push
 
       - name: Publish updated @deckodex/tcg-data to npm
-        if: steps.diff.outputs.changed == 'true' && secrets.NPM_TOKEN != ''
+        if: steps.diff.outputs.changed == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --access public
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "NPM_TOKEN not configured; skipping npm publish"
+            exit 0
+          fi
+          npm publish --access public
 
       - name: Sync Hugging Face dataset
-        if: steps.diff.outputs.changed == 'true' && secrets.HF_TOKEN != ''
+        if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN not configured; skipping Hugging Face sync"
+            exit 0
+          fi
           python3 -m pip install --quiet huggingface_hub
           python3 scripts/sync-hf.py deckodex/tcg-cards
 
       - name: Sync Kaggle dataset (optional)
-        if: steps.diff.outputs.changed == 'true' && secrets.KAGGLE_USERNAME != '' && secrets.KAGGLE_KEY != ''
+        if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "Kaggle secrets not configured; skipping Kaggle sync"
+            exit 0
+          fi
           python3 -m pip install --quiet kaggle
           mkdir -p /tmp/kaggle-bundle
           cp kaggle/dataset-metadata.json /tmp/kaggle-bundle/

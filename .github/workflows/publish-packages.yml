@@ -9,7 +9,6 @@ on:
 jobs:
   npm:
     runs-on: ubuntu-latest
-    if: secrets.NPM_TOKEN != ''
     permissions:
       contents: read
       id-token: write
@@ -22,9 +21,15 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
-      - env:
+      - name: Publish @deckodex/tcg-data to npm
+        env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --access public --provenance
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "NPM_TOKEN not configured; skipping npm publish"
+            exit 0
+          fi
+          npm publish --access public --provenance
 
   jsr:
     runs-on: ubuntu-latest
