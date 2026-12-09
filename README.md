@@ -6,13 +6,13 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Deckodex%2Ftcg--cards-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Deckodex/tcg-cards)
 [![API](https://img.shields.io/badge/API-deckodex.com%2Fdevelopers-f59e0b)](https://deckodex.com/developers)
 
-Open, automatically updated JSON, CSV, and JSONL datasets plus zero-bloat TypeScript (npm / JSR) and Python (PyPI) clients for every trading card game on **[Deckodex](https://deckodex.com)**.
+Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for the games on [Deckodex](https://deckodex.com).
 
 ### Packages & Mirrors
 
 | Channel | Link | Install / Usage |
 |---|---|---|
-| **Live REST API** | [deckodex.com/developers](https://deckodex.com/developers) | `GET https://deckodex.com/api/v1/games` (no key, `CORS: *`, hourly cache) |
+| **REST API** | [deckodex.com/developers](https://deckodex.com/developers) | `GET https://deckodex.com/api/v1/games` (no key, `CORS: *`, hourly cache) |
 | **npm** | [@deckodex/tcg-data](https://www.npmjs.com/package/@deckodex/tcg-data) | `npm install @deckodex/tcg-data` |
 | **JSR** | [@deckodex/tcg-data](https://jsr.io/@deckodex/tcg-data) | `npx jsr add @deckodex/tcg-data` |
 | **PyPI** | [deckodex](https://pypi.org/project/deckodex/) | `pip install deckodex` |
@@ -66,14 +66,14 @@ cards = fetch_cards("cyberpunk")
 meta = fetch_meta("cyberpunk")
 ```
 
-### Direct HTTP / CDN (no install)
+### HTTP / CDN
 
 ```bash
-# Live hourly-cached API
+# HTTP API (cached hourly)
 curl -s https://deckodex.com/api/v1/games
 curl -s "https://deckodex.com/api/v1/cyberpunk/cards"
 
-# Static JSON via jsDelivr CDN
+# Static JSON via jsDelivr
 curl -s https://cdn.jsdelivr.net/npm/@deckodex/tcg-data/data/cyberpunk/cards.json
 ```
 

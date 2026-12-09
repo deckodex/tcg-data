@@ -1,15 +1,15 @@
 # Naruto Card Game Open Dataset
 
-Maintained automatically from **[Deckodex](https://deckodex.com/naruto)** ([API docs](https://deckodex.com/developers)).
+Updated weekly from [Naruto Card Game on Deckodex](https://deckodex.com/naruto) ([API docs](https://deckodex.com/developers)).
 
 - **Cards:** 25
-- **Live API:** `https://deckodex.com/api/v1/naruto/cards`
+- **API:** `https://deckodex.com/api/v1/naruto/cards`
 
 ## Files
 
-- [`cards.json`](./cards.json) — Full structured card & print catalog
-- [`cards.csv`](./cards.csv) — Flat spreadsheet-ready card table
-- [`cards.jsonl`](./cards.jsonl) — Line-delimited JSON for DuckDB / Pandas / Hugging Face
+- [`cards.json`](./cards.json): cards and prints
+- [`cards.csv`](./cards.csv): flat CSV card table
+- [`cards.jsonl`](./cards.jsonl): line-delimited JSON
 
 ## Quick usage
 

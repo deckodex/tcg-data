@@ -1,19 +1,19 @@
 # Cyberpunk TCG Open Dataset
 
-Maintained automatically from **[Deckodex](https://deckodex.com/cyberpunk)** ([API docs](https://deckodex.com/developers)).
+Updated weekly from [Cyberpunk TCG on Deckodex](https://deckodex.com/cyberpunk) ([API docs](https://deckodex.com/developers)).
 
 - **Cards:** 153
 - **Sets:** 3
 - **Latest Meta:** MS01 (119 decks)
-- **Live API:** `https://deckodex.com/api/v1/cyberpunk/cards`
+- **API:** `https://deckodex.com/api/v1/cyberpunk/cards`
 
 ## Files
 
-- [`cards.json`](./cards.json) — Full structured card & print catalog
-- [`cards.csv`](./cards.csv) — Flat spreadsheet-ready card table
-- [`cards.jsonl`](./cards.jsonl) — Line-delimited JSON for DuckDB / Pandas / Hugging Face
-- [`sets.json`](./sets.json) — Registered sets, release dates and card counts
-- [`meta.json`](./meta.json) — Latest tournament tier-list snapshot
+- [`cards.json`](./cards.json): cards and prints
+- [`cards.csv`](./cards.csv): flat CSV card table
+- [`cards.jsonl`](./cards.jsonl): line-delimited JSON
+- [`sets.json`](./sets.json): sets, release dates and card counts
+- [`meta.json`](./meta.json): latest tournament tier list snapshot
 
 ## Quick usage
 

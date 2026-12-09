@@ -124,19 +124,19 @@ function cardsToJsonl(gameId, cards) {
 
 function buildGameReadme(game, stats) {
   const files = [
-    "- [`cards.json`](./cards.json) — Full structured card & print catalog",
-    "- [`cards.csv`](./cards.csv) — Flat spreadsheet-ready card table",
-    "- [`cards.jsonl`](./cards.jsonl) — Line-delimited JSON for DuckDB / Pandas / Hugging Face",
-    stats.hasSets ? "- [`sets.json`](./sets.json) — Registered sets, release dates and card counts" : null,
-    stats.hasMeta ? "- [`meta.json`](./meta.json) — Latest tournament tier-list snapshot" : null,
+    "- [`cards.json`](./cards.json): cards and prints",
+    "- [`cards.csv`](./cards.csv): flat CSV card table",
+    "- [`cards.jsonl`](./cards.jsonl): line-delimited JSON",
+    stats.hasSets ? "- [`sets.json`](./sets.json): sets, release dates and card counts" : null,
+    stats.hasMeta ? "- [`meta.json`](./meta.json): latest tournament tier list snapshot" : null,
   ].filter(Boolean);
 
   return `# ${game.name} Open Dataset
 
-Maintained automatically from **[Deckodex](${game.url})** ([API docs](${BASE_URL}/developers)).
+Updated weekly from [${game.name} on Deckodex](${game.url}) ([API docs](${BASE_URL}/developers)).
 
 - **Cards:** ${stats.cards.toLocaleString("en-US")}
-${stats.hasSets ? `- **Sets:** ${stats.sets}\n` : ""}${stats.metaLabel !== "—" ? `- **Latest Meta:** ${stats.metaLabel}\n` : ""}- **Live API:** \`${game.endpoints.cards}\`
+${stats.hasSets ? `- **Sets:** ${stats.sets}\n` : ""}${stats.metaLabel !== "—" ? `- **Latest Meta:** ${stats.metaLabel}\n` : ""}- **API:** \`${game.endpoints.cards}\`
 
 ## Files
 
@@ -174,13 +174,13 @@ function buildRootReadme(games, summaries) {
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Deckodex%2Ftcg--cards-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Deckodex/tcg-cards)
 [![API](https://img.shields.io/badge/API-deckodex.com%2Fdevelopers-f59e0b)](${BASE_URL}/developers)
 
-Open, automatically updated JSON, CSV, and JSONL datasets plus zero-bloat TypeScript (npm / JSR) and Python (PyPI) clients for every trading card game on **[Deckodex](${BASE_URL})**.
+Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for the games on [Deckodex](${BASE_URL}).
 
 ### Packages & Mirrors
 
 | Channel | Link | Install / Usage |
 |---|---|---|
-| **Live REST API** | [deckodex.com/developers](${BASE_URL}/developers) | \`GET ${BASE_URL}/api/v1/games\` (no key, \`CORS: *\`, hourly cache) |
+| **REST API** | [deckodex.com/developers](${BASE_URL}/developers) | \`GET ${BASE_URL}/api/v1/games\` (no key, \`CORS: *\`, hourly cache) |
 | **npm** | [@deckodex/tcg-data](https://www.npmjs.com/package/@deckodex/tcg-data) | \`npm install @deckodex/tcg-data\` |
 | **JSR** | [@deckodex/tcg-data](https://jsr.io/@deckodex/tcg-data) | \`npx jsr add @deckodex/tcg-data\` |
 | **PyPI** | [deckodex](https://pypi.org/project/deckodex/) | \`pip install deckodex\` |
@@ -232,14 +232,14 @@ cards = fetch_cards("${exampleGame}")
 meta = fetch_meta("${exampleGame}")
 \`\`\`
 
-### Direct HTTP / CDN (no install)
+### HTTP / CDN
 
 \`\`\`bash
-# Live hourly-cached API
+# HTTP API (cached hourly)
 curl -s ${BASE_URL}/api/v1/games
 curl -s "${BASE_URL}/api/v1/${exampleGame}/cards"
 
-# Static JSON via jsDelivr CDN
+# Static JSON via jsDelivr
 curl -s https://cdn.jsdelivr.net/npm/@deckodex/tcg-data/data/${exampleGame}/cards.json
 \`\`\`
 
@@ -288,7 +288,7 @@ ${configs}
 
 # Deckodex Open TCG Card Database
 
-Structured card catalogs for every trading card game tracked on **[Deckodex](${BASE_URL})**, automatically updated weekly from the public [Deckodex API](${BASE_URL}/developers).
+Card catalogs for ${summaries.map((s) => s.name).join(", ")}, updated weekly from [Deckodex](${BASE_URL}) ([API docs](${BASE_URL}/developers)).
 
 ## Splits (${summaries.length} games)
 

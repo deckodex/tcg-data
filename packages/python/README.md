@@ -1,6 +1,6 @@
 # deckodex (Python)
 
-Zero-dependency typed Python client for the **[Deckodex Public TCG API](https://deckodex.com/developers)** — covering Cyberpunk TCG, Gundam Card Game, Naruto Card Game, and every future game added to Deckodex.
+Typed Python client for the [Deckodex API](https://deckodex.com/developers) (Cyberpunk TCG, Gundam Card Game, Naruto Card Game). Uses only the standard library.
 
 ## Install
 

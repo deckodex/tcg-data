@@ -32,7 +32,7 @@ configs:
 
 # Deckodex Open TCG Card Database
 
-Structured card catalogs for every trading card game tracked on **[Deckodex](https://deckodex.com)**, automatically updated weekly from the public [Deckodex API](https://deckodex.com/developers).
+Card catalogs for Gundam Card Game, Cyberpunk TCG, Naruto Card Game, updated weekly from [Deckodex](https://deckodex.com) ([API docs](https://deckodex.com/developers)).
 
 ## Splits (3 games)
 

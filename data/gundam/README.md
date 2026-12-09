@@ -1,19 +1,19 @@
 # Gundam Card Game Open Dataset
 
-Maintained automatically from **[Deckodex](https://deckodex.com/gundam)** ([API docs](https://deckodex.com/developers)).
+Updated weekly from [Gundam Card Game on Deckodex](https://deckodex.com/gundam) ([API docs](https://deckodex.com/developers)).
 
 - **Cards:** 1,334
 - **Sets:** 22
 - **Latest Meta:** GD06 (62 decks)
-- **Live API:** `https://deckodex.com/api/v1/gundam/cards`
+- **API:** `https://deckodex.com/api/v1/gundam/cards`
 
 ## Files
 
-- [`cards.json`](./cards.json) — Full structured card & print catalog
-- [`cards.csv`](./cards.csv) — Flat spreadsheet-ready card table
-- [`cards.jsonl`](./cards.jsonl) — Line-delimited JSON for DuckDB / Pandas / Hugging Face
-- [`sets.json`](./sets.json) — Registered sets, release dates and card counts
-- [`meta.json`](./meta.json) — Latest tournament tier-list snapshot
+- [`cards.json`](./cards.json): cards and prints
+- [`cards.csv`](./cards.csv): flat CSV card table
+- [`cards.jsonl`](./cards.jsonl): line-delimited JSON
+- [`sets.json`](./sets.json): sets, release dates and card counts
+- [`meta.json`](./meta.json): latest tournament tier list snapshot
 
 ## Quick usage
 
