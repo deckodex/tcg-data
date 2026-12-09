@@ -2,9 +2,9 @@
 
 Updated weekly from [Gundam Card Game on Deckodex](https://deckodex.com/gundam) ([API docs](https://deckodex.com/developers)).
 
-- **Cards:** 1,334
+- **Cards:** 1,348
 - **Sets:** 22
-- **Latest Meta:** GD06 (62 decks)
+- **Latest Meta:** GD06 (70 decks)
 - **API:** `https://deckodex.com/api/v1/gundam/cards`
 
 ## Files

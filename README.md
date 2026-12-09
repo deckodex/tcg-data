@@ -25,8 +25,8 @@ Every game added to Deckodex appears here automatically on the next weekly sync.
 
 | Game | ID | Cards | Sets | Latest Meta | Data |
 |---|---|---:|---:|---|---|
-| [Gundam Card Game](https://deckodex.com/gundam) | `gundam` | 1,334 | 22 | GD06 (62 decks) | [`data/gundam/`](./data/gundam/) |
-| [Cyberpunk TCG](https://deckodex.com/cyberpunk) | `cyberpunk` | 153 | 3 | MS01 (119 decks) | [`data/cyberpunk/`](./data/cyberpunk/) |
+| [Gundam Card Game](https://deckodex.com/gundam) | `gundam` | 1,348 | 22 | GD06 (70 decks) | [`data/gundam/`](./data/gundam/) |
+| [Cyberpunk TCG](https://deckodex.com/cyberpunk) | `cyberpunk` | 153 | 3 | MS01 (144 decks) | [`data/cyberpunk/`](./data/cyberpunk/) |
 | [Naruto Card Game](https://deckodex.com/naruto) | `naruto` | 25 | — | — | [`data/naruto/`](./data/naruto/) |
 
 ## Quick Start

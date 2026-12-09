@@ -38,7 +38,7 @@ Card catalogs for Gundam Card Game, Cyberpunk TCG, Naruto Card Game, updated wee
 
 | Game | Config | Cards | Path |
 |---|---|---:|---|
-| [Gundam Card Game](https://deckodex.com/gundam) | `gundam` | 1,334 | `data/gundam/cards.jsonl` |
+| [Gundam Card Game](https://deckodex.com/gundam) | `gundam` | 1,348 | `data/gundam/cards.jsonl` |
 | [Cyberpunk TCG](https://deckodex.com/cyberpunk) | `cyberpunk` | 153 | `data/cyberpunk/cards.jsonl` |
 | [Naruto Card Game](https://deckodex.com/naruto) | `naruto` | 25 | `data/naruto/cards.jsonl` |
 

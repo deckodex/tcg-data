@@ -1,6 +1,6 @@
 {
   "name": "@deckodex/tcg-data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Typed client and open JSON snapshots for Cyberpunk TCG, Gundam Card Game, Naruto Card Game and every future TCG on Deckodex.",
   "license": "MIT",
   "type": "module",

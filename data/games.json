@@ -1,6 +1,8 @@
 {
   "version": "v1",
   "attribution": "Served by Deckodex (https://deckodex.com/developers). Card names, game text and art belong to their respective publishers.",
+  "docs": "https://deckodex.com/developers",
+  "openapi": "https://deckodex.com/api/v1/openapi.json",
   "games": [
     {
       "id": "gundam",

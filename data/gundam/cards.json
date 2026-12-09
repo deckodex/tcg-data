@@ -2,7 +2,7 @@
   "version": "v1",
   "attribution": "Served by Deckodex (https://deckodex.com/developers). Card names, game text and art belong to their respective publishers.",
   "game": "gundam",
-  "count": 1334,
+  "count": 1348,
   "cards": [
     {
       "cardNumber": "EB01-001",
@@ -853,8 +853,8 @@
       "hasFaq": false,
       "effect": "<Breach 3> (When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)\n【Attack】Choose 1 enemy Unit with <Blocker> that is Lv.5 or lower. Deal 2 damage to it.",
       "keywords": [
-        "Breach",
-        "Blocker"
+        "Blocker",
+        "Breach"
       ],
       "triggers": [
         "Attack"
@@ -1597,8 +1597,8 @@
       "hasFaq": false,
       "effect": "<Suppression> (Damage to Shields by an attack is dealt to the first 2 cards simultaneously.)\n【When Paired】Choose 1 enemy Unit with <Repair>. Return it to its owner's hand.",
       "keywords": [
-        "Suppression",
-        "Repair"
+        "Repair",
+        "Suppression"
       ],
       "triggers": [
         "When Paired"
@@ -2245,8 +2245,8 @@
       "hasFaq": false,
       "effect": "【Burst】Add this card to your hand.\nWhile this Unit has <Repair>, it gains <Breach 1>.\n(When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)",
       "keywords": [
-        "Repair",
-        "Breach"
+        "Breach",
+        "Repair"
       ],
       "triggers": [
         "Burst"
@@ -6067,8 +6067,8 @@
       "hasFaq": true,
       "effect": "<Breach 4> (When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)\n【Deploy】If there are 10 or more (Zeon)/(Neo Zeon) Unit cards in your trash, deal 4 damage to all Units with <Blocker>.",
       "keywords": [
-        "Breach",
-        "Blocker"
+        "Blocker",
+        "Breach"
       ],
       "triggers": [
         "Deploy"
@@ -6152,8 +6152,8 @@
       "hasFaq": false,
       "effect": "<Breach 4> (When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)\n【Attack】Choose 1 enemy Unit with <Blocker> that is Lv.3 or lower. Destroy it.",
       "keywords": [
-        "Breach",
-        "Blocker"
+        "Blocker",
+        "Breach"
       ],
       "triggers": [
         "Attack"
@@ -9843,6 +9843,22 @@
           "setName": "Edition Beta",
           "isAltArt": false,
           "imageUrl": "https://img.deckodex.com/GD01-117_p2.webp"
+        },
+        {
+          "cardId": "GD01-117_p3",
+          "rarity": "R",
+          "setCode": "GD01",
+          "setName": "Events",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD01-117_p3.webp"
+        },
+        {
+          "cardId": "GD01-117_p4",
+          "rarity": "R",
+          "setCode": "GD01",
+          "setName": "Events",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD01-117_p4.webp"
         }
       ],
       "lv": 5,
@@ -13138,8 +13154,8 @@
       "hasFaq": false,
       "effect": "<High-Maneuver> (This Unit can't be blocked.)\n【During Pair】While there are 4 or more Command cards in your trash, this Unit gains <Blocker>.\n(Rest this Unit to change the attack target to it.)",
       "keywords": [
-        "High-Maneuver",
-        "Blocker"
+        "Blocker",
+        "High-Maneuver"
       ],
       "triggers": [
         "During Pair"
@@ -13915,6 +13931,14 @@
           "setName": "Dual Impact [GD02]",
           "isAltArt": true,
           "imageUrl": "https://img.deckodex.com/GD02-094_p1.webp"
+        },
+        {
+          "cardId": "GD02-094_p2",
+          "rarity": "R",
+          "setCode": "GD02",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD02-094_p2.webp"
         }
       ],
       "lv": 4,
@@ -15989,8 +16013,8 @@
       "hasFaq": false,
       "effect": "<Breach 5> (When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)\n【Attack】Choose 1 enemy Unit with <Blocker>. Deal 5 damage to it.",
       "keywords": [
-        "Breach",
-        "Blocker"
+        "Blocker",
+        "Breach"
       ],
       "triggers": [
         "Attack"
@@ -21726,8 +21750,8 @@
       "hasFaq": false,
       "effect": "While you have a red (Super Soldier) Pilot in play, this Unit gains <First Strike>.\n(While this Unit is attacking, it deals damage before the enemy Unit.)\nWhile you have a green (Super Soldier) Pilot in play, this Unit gains <Breach 3>.\n(When this Unit's attack destroys an enemy Unit, deal the specified amount of damage to the first card in that opponent's shield area.)",
       "keywords": [
-        "First Strike",
-        "Breach"
+        "Breach",
+        "First Strike"
       ],
       "triggers": [],
       "prints": [
@@ -22160,6 +22184,14 @@
           "setName": "Phantom Aria [GD04]",
           "isAltArt": true,
           "imageUrl": "https://img.deckodex.com/GD04-049_p1.webp"
+        },
+        {
+          "cardId": "GD04-049_p2",
+          "rarity": "LR",
+          "setCode": "GD04",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD04-049_p2.webp"
         }
       ],
       "lv": 8,
@@ -22800,13 +22832,13 @@
       "hasFaq": true,
       "effect": "【Activate･Main】【Once per Turn】①：Choose 1 Unit card with <Repair>/<Breach>/<First Strike>/<Support>/<High-Maneuver>/<Suppression>/<Blocker> from any player's trash.  During this turn, this Unit gets AP+1 and all <Repair>/<Breach>/<First Strike>/<Support>/<High-Maneuver>/<Suppression>/<Blocker> on that Unit card.",
       "keywords": [
-        "Repair",
+        "Blocker",
         "Breach",
         "First Strike",
-        "Support",
         "High-Maneuver",
-        "Suppression",
-        "Blocker"
+        "Repair",
+        "Support",
+        "Suppression"
       ],
       "triggers": [
         "Activate･Main",
@@ -33100,8 +33132,8 @@
       "hasFaq": false,
       "effect": "【Burst】Add this card to your hand.\n【During Link】While this Unit has<Repair>, it gains<High-Maneuver>.\n(This Unit can't be blocked.)",
       "keywords": [
-        "Repair",
-        "High-Maneuver"
+        "High-Maneuver",
+        "Repair"
       ],
       "triggers": [
         "Burst",
@@ -33908,8 +33940,8 @@
       "hasFaq": false,
       "effect": "【Main】Deploy 1 [Gundam Calibarn]((Academy)･AP5･HP3･<High-Maneuver>) Unit token or 1 [Gundam Aerial Rebuild]((Quiet Zero)･AP3･HP5･<Breach 3>) Unit token.",
       "keywords": [
-        "High-Maneuver",
-        "Breach"
+        "Breach",
+        "High-Maneuver"
       ],
       "triggers": [
         "Main"
@@ -35376,6 +35408,37 @@
       "link": "[Allenby Beardsley]"
     },
     {
+      "cardNumber": "GD07-052",
+      "name": "Mandala Gundam",
+      "type": "UNIT",
+      "color": "Red",
+      "cost": 3,
+      "url": "https://deckodex.com/gundam/card/GD07-052",
+      "isSpoiler": true,
+      "hasFaq": false,
+      "effect": "<First Strike> (While this Unit is attacking, it deals damage before the enemy Unit.)",
+      "keywords": [
+        "First Strike"
+      ],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "GD07-052-sp",
+          "rarity": "C",
+          "setCode": "GD07",
+          "setName": "Blazing Fist [GD07]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD07-052-sp.webp"
+        }
+      ],
+      "lv": 4,
+      "ap": 3,
+      "hp": 3,
+      "zone": "Space Earth",
+      "trait": "(MF)",
+      "link": "[Kyral Mekirel]"
+    },
+    {
       "cardNumber": "GD07-053",
       "name": "Daughtress Neo",
       "type": "UNIT",
@@ -35416,8 +35479,8 @@
       "hasFaq": false,
       "effect": "While your opponent has an EX Resource, this Unit gains <First Strike>.\n(While this Unit is attacking, it deals damage before the enemy Unit.)\n【When Paired】This Unit gains <Breach 3> during this turn. Then, choose 1 enemy player. That player places 1 EX Resource.\n(During your turn, when this Unit destroys an enemy Unit with battle damage, deal the specified amount of damage to the first card in that opponent's shield area.)",
       "keywords": [
-        "First Strike",
-        "Breach"
+        "Breach",
+        "First Strike"
       ],
       "triggers": [
         "When Paired"
@@ -35813,6 +35876,36 @@
       "link": "(Superpower Bloc) Trait"
     },
     {
+      "cardNumber": "GD07-091",
+      "name": "G-Exes Jackedge",
+      "type": "UNIT",
+      "color": "White",
+      "cost": 2,
+      "url": "https://deckodex.com/gundam/card/GD07-091",
+      "isSpoiler": true,
+      "hasFaq": false,
+      "effect": "<Blocker> (Rest this Unit to change the attack target to it.)",
+      "keywords": [
+        "Blocker"
+      ],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "GD07-091-sp",
+          "rarity": "C",
+          "setCode": "GD07",
+          "setName": "Blazing Fist [GD07]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD07-091-sp.webp"
+        }
+      ],
+      "lv": 3,
+      "ap": 2,
+      "hp": 4,
+      "zone": "Space Earth",
+      "trait": "(Space Pirates)"
+    },
+    {
       "cardNumber": "GD07-097",
       "name": "Norris Packard",
       "type": "PILOT",
@@ -36019,6 +36112,36 @@
       "lv": 3
     },
     {
+      "cardNumber": "GD07-117",
+      "name": "Mandala-Enjin Gokurakuojo",
+      "type": "COMMAND",
+      "color": "Red",
+      "cost": 1,
+      "url": "https://deckodex.com/gundam/card/GD07-117",
+      "isSpoiler": true,
+      "hasFaq": false,
+      "effect": "【Main】/ 【Action】Choose 1 enemy Unit. Deal 1 damage to it for every 4 (MF) Unit cards in your trash.",
+      "keywords": [],
+      "triggers": [
+        "Main",
+        "Action"
+      ],
+      "prints": [
+        {
+          "cardId": "GD07-117-sp",
+          "rarity": "C",
+          "setCode": "GD07",
+          "setName": "Blazing Fist [GD07]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD07-117-sp.webp"
+        }
+      ],
+      "lv": 4,
+      "ap": 2,
+      "hp": 0,
+      "trait": "(Gundam Fighter) (Special Move)"
+    },
+    {
       "cardNumber": "GD07-119",
       "name": "Betrayal",
       "type": "COMMAND",
@@ -36071,6 +36194,33 @@
         }
       ],
       "lv": 4
+    },
+    {
+      "cardNumber": "GD07-125",
+      "name": "Anti Federation Group",
+      "type": "COMMAND",
+      "color": "White",
+      "cost": 1,
+      "url": "https://deckodex.com/gundam/card/GD07-125",
+      "isSpoiler": true,
+      "hasFaq": false,
+      "effect": "【Main】/ 【Action】Choose 1 Unit card from the enemy's trash. Return it to the bottom of its owner's deck.",
+      "keywords": [],
+      "triggers": [
+        "Main",
+        "Action"
+      ],
+      "prints": [
+        {
+          "cardId": "GD07-125-sp",
+          "rarity": "C",
+          "setCode": "GD07",
+          "setName": "Blazing Fist [GD07]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/GD07-125-sp.webp"
+        }
+      ],
+      "lv": 1
     },
     {
       "cardNumber": "GD07-127",
@@ -39537,6 +39687,286 @@
       "trait": "-",
       "link": "-",
       "sourceTitle": "Mobile Suit Gundam SEED DESTINY",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-069",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-069",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-069",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-069.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-070",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-070",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-070",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-070.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-071",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-071",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-071",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-071.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-072",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-072",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-072",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-072.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-073",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-073",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-073",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-073.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-074",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-074",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-074",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-074.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-075",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-075",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-075",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-075.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-076",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-076",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-076",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-076.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-077",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-077",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-077",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-077.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
+      "block": "2"
+    },
+    {
+      "cardNumber": "RP-078",
+      "name": "Resource",
+      "type": "RESOURCE",
+      "color": "-",
+      "cost": null,
+      "url": "https://deckodex.com/gundam/card/RP-078",
+      "isSpoiler": false,
+      "hasFaq": false,
+      "effect": "-",
+      "keywords": [],
+      "triggers": [],
+      "prints": [
+        {
+          "cardId": "RP-078",
+          "rarity": "P",
+          "setCode": "RP",
+          "setName": "Premium Accessory Set -After War Gundam X- [PB04]",
+          "isAltArt": false,
+          "imageUrl": "https://img.deckodex.com/RP-078.webp"
+        }
+      ],
+      "zone": "-",
+      "trait": "-",
+      "link": "-",
+      "sourceTitle": "After War Gundam X",
       "block": "2"
     },
     {

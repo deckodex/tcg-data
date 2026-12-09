@@ -6,20 +6,20 @@
   "availableFormats": [
     "MS01"
   ],
-  "snapshotDate": "2026-12-08",
-  "deckTotal": 119,
+  "snapshotDate": "2026-12-09",
+  "deckTotal": 144,
   "url": "https://deckodex.com/cyberpunk/meta/MS01",
   "archetypes": [
     {
       "name": "alt cunningham / hanako arasaka / jackie welles: pour one out for me",
       "slug": "alt-cunningham-hanako-arasaka-jackie-welles-pour-one-out-for-me",
       "tier": "S",
-      "deckCount": 24,
-      "metaSharePct": 20.17,
-      "topCutSharePct": 25.4,
+      "deckCount": 27,
+      "metaSharePct": 18.75,
+      "topCutSharePct": 25.71,
       "firstPlaceCount": 2,
-      "top8Count": 16,
-      "avgPlacing": 9.08,
+      "top8Count": 18,
+      "avgPlacing": 8.85,
       "colors": [
         "Blue",
         "Green"
@@ -30,12 +30,12 @@
       "name": "adam smasher / river ward / viktor vektor",
       "slug": "adam-smasher-river-ward-viktor-vektor",
       "tier": "S",
-      "deckCount": 15,
-      "metaSharePct": 12.61,
-      "topCutSharePct": 12.7,
+      "deckCount": 20,
+      "metaSharePct": 13.89,
+      "topCutSharePct": 11.43,
       "firstPlaceCount": 1,
       "top8Count": 8,
-      "avgPlacing": 8.6,
+      "avgPlacing": 11.05,
       "colors": [
         "Red",
         "Yellow"
@@ -45,13 +45,13 @@
     {
       "name": "jackie welles: mama's favorite / padre / v: streetkid",
       "slug": "jackie-welles-mama's-favorite-padre-v-streetkid",
-      "tier": "A",
-      "deckCount": 11,
-      "metaSharePct": 9.24,
-      "topCutSharePct": 7.94,
+      "tier": "S",
+      "deckCount": 15,
+      "metaSharePct": 10.42,
+      "topCutSharePct": 10,
       "firstPlaceCount": 1,
-      "top8Count": 5,
-      "avgPlacing": 12.09,
+      "top8Count": 7,
+      "avgPlacing": 12.67,
       "colors": [
         "Red",
         "Green"
@@ -62,12 +62,12 @@
       "name": "adam smasher / muamar reyes / river ward",
       "slug": "adam-smasher-muamar-reyes-river-ward",
       "tier": "A",
-      "deckCount": 10,
-      "metaSharePct": 8.4,
-      "topCutSharePct": 12.7,
+      "deckCount": 11,
+      "metaSharePct": 7.64,
+      "topCutSharePct": 11.43,
       "firstPlaceCount": 2,
       "top8Count": 8,
-      "avgPlacing": 9.3,
+      "avgPlacing": 9.27,
       "colors": [
         "Red",
         "Yellow"
@@ -78,12 +78,12 @@
       "name": "adam smasher / padre / v: streetkid",
       "slug": "adam-smasher-padre-v-streetkid",
       "tier": "A",
-      "deckCount": 8,
-      "metaSharePct": 6.72,
-      "topCutSharePct": 11.11,
+      "deckCount": 10,
+      "metaSharePct": 6.94,
+      "topCutSharePct": 11.43,
       "firstPlaceCount": 1,
-      "top8Count": 7,
-      "avgPlacing": 4.88,
+      "top8Count": 8,
+      "avgPlacing": 6.4,
       "colors": [
         "Red",
         "Green"
@@ -93,10 +93,10 @@
     {
       "name": "adam smasher / saburo arasaka / v: streetkid",
       "slug": "adam-smasher-saburo-arasaka-v-streetkid",
-      "tier": "A",
+      "tier": "B",
       "deckCount": 7,
-      "metaSharePct": 5.88,
-      "topCutSharePct": 6.35,
+      "metaSharePct": 4.86,
+      "topCutSharePct": 5.71,
       "firstPlaceCount": 0,
       "top8Count": 4,
       "avgPlacing": 10.86,
@@ -107,12 +107,28 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/adam-smasher-saburo-arasaka-v-streetkid"
     },
     {
+      "name": "goro takemura: hands unclean / saburo arasaka / yorinobu arasaka",
+      "slug": "goro-takemura-hands-unclean-saburo-arasaka-yorinobu-arasaka",
+      "tier": "B",
+      "deckCount": 3,
+      "metaSharePct": 2.08,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 17,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-hands-unclean-saburo-arasaka-yorinobu-arasaka"
+    },
+    {
       "name": "adam smasher / dexter deshawn / saburo arasaka",
       "slug": "adam-smasher-dexter-deshawn-saburo-arasaka",
       "tier": "B",
       "deckCount": 3,
-      "metaSharePct": 2.52,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 2.08,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 14,
@@ -127,8 +143,8 @@
       "slug": "adam-smasher-hanako-arasaka-v-streetkid",
       "tier": "B",
       "deckCount": 3,
-      "metaSharePct": 2.52,
-      "topCutSharePct": 3.17,
+      "metaSharePct": 2.08,
+      "topCutSharePct": 2.86,
       "firstPlaceCount": 1,
       "top8Count": 2,
       "avgPlacing": 6,
@@ -143,7 +159,7 @@
       "slug": "river-ward-royce-viktor-vektor",
       "tier": "Fringe",
       "deckCount": 2,
-      "metaSharePct": 1.68,
+      "metaSharePct": 1.39,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -155,11 +171,42 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/river-ward-royce-viktor-vektor"
     },
     {
+      "name": "jackie welles: pour one out for me / judy álvarez / v: corporate exile",
+      "slug": "jackie-welles-pour-one-out-for-me-judy-álvarez-v-corporate-exile",
+      "tier": "Fringe",
+      "deckCount": 2,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 16,
+      "colors": [
+        "Blue"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/jackie-welles-pour-one-out-for-me-judy-%C3%A1lvarez-v-corporate-exile"
+    },
+    {
+      "name": "adam smasher / dum dum / river ward",
+      "slug": "adam-smasher-dum-dum-river-ward",
+      "tier": "Fringe",
+      "deckCount": 2,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 13.5,
+      "colors": [
+        "Red",
+        "Yellow"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/adam-smasher-dum-dum-river-ward"
+    },
+    {
       "name": "adam smasher / kerry eurodyne / river ward",
       "slug": "adam-smasher-kerry-eurodyne-river-ward",
       "tier": "Fringe",
       "deckCount": 2,
-      "metaSharePct": 1.68,
+      "metaSharePct": 1.39,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -171,28 +218,12 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/adam-smasher-kerry-eurodyne-river-ward"
     },
     {
-      "name": "jackie welles: mama's favorite / johnny silverhand / padre",
-      "slug": "jackie-welles-mama's-favorite-johnny-silverhand-padre",
-      "tier": "Fringe",
-      "deckCount": 2,
-      "metaSharePct": 1.68,
-      "topCutSharePct": 3.17,
-      "firstPlaceCount": 0,
-      "top8Count": 2,
-      "avgPlacing": 7,
-      "colors": [
-        "Red",
-        "Green"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/jackie-welles-mama's-favorite-johnny-silverhand-padre"
-    },
-    {
       "name": "alt cunningham / jackie welles: pour one out for me / v: streetkid",
       "slug": "alt-cunningham-jackie-welles-pour-one-out-for-me-v-streetkid",
       "tier": "Fringe",
       "deckCount": 2,
-      "metaSharePct": 1.68,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 6,
@@ -203,12 +234,28 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/alt-cunningham-jackie-welles-pour-one-out-for-me-v-streetkid"
     },
     {
+      "name": "jackie welles: mama's favorite / johnny silverhand / padre",
+      "slug": "jackie-welles-mama's-favorite-johnny-silverhand-padre",
+      "tier": "Fringe",
+      "deckCount": 2,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 2.86,
+      "firstPlaceCount": 0,
+      "top8Count": 2,
+      "avgPlacing": 7,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/jackie-welles-mama's-favorite-johnny-silverhand-padre"
+    },
+    {
       "name": "dum dum / muamar reyes / river ward",
       "slug": "dum-dum-muamar-reyes-river-ward",
       "tier": "Fringe",
       "deckCount": 2,
-      "metaSharePct": 1.68,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 7.5,
@@ -218,122 +265,27 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/dum-dum-muamar-reyes-river-ward"
     },
     {
-      "name": "goro takemura: hands unclean / saburo arasaka / yorinobu arasaka",
-      "slug": "goro-takemura-hands-unclean-saburo-arasaka-yorinobu-arasaka",
+      "name": "river ward / rogue amendiares / v: corporate exile",
+      "slug": "river-ward-rogue-amendiares-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 2,
-      "metaSharePct": 1.68,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 14.5,
-      "colors": [
-        "Red",
-        "Green"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-hands-unclean-saburo-arasaka-yorinobu-arasaka"
-    },
-    {
-      "name": "hanako arasaka / royce / v: streetkid",
-      "slug": "hanako-arasaka-royce-v-streetkid",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 21,
-      "colors": [
-        "Red",
-        "Green"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/hanako-arasaka-royce-v-streetkid"
-    },
-    {
-      "name": "goro takemura: vengeful bodyguard / panam palmer / v: corporate exile",
-      "slug": "goro-takemura-vengeful-bodyguard-panam-palmer-v-corporate-exile",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 22,
-      "colors": [
-        "Blue",
-        "Green"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-vengeful-bodyguard-panam-palmer-v-corporate-exile"
-    },
-    {
-      "name": "adam smasher / dum dum / river ward",
-      "slug": "adam-smasher-dum-dum-river-ward",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 9,
-      "colors": [
-        "Red",
-        "Yellow"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/adam-smasher-dum-dum-river-ward"
-    },
-    {
-      "name": "muamar reyes / river ward / rogue amendiares",
-      "slug": "muamar-reyes-river-ward-rogue-amendiares",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 11,
-      "colors": [
-        "Yellow"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/muamar-reyes-river-ward-rogue-amendiares"
-    },
-    {
-      "name": "dexter deshawn / goro takemura: hands unclean / jackie welles: mama's favorite",
-      "slug": "dexter-deshawn-goro-takemura-hands-unclean-jackie-welles-mama's-favorite",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
-      "firstPlaceCount": 0,
+      "metaSharePct": 1.39,
+      "topCutSharePct": 1.43,
+      "firstPlaceCount": 1,
       "top8Count": 1,
-      "avgPlacing": 3,
-      "colors": [
-        "Red",
-        "Green"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/dexter-deshawn-goro-takemura-hands-unclean-jackie-welles-mama's-favorite"
-    },
-    {
-      "name": "rogue amendiares / v: corporate exile / wakako okada",
-      "slug": "rogue-amendiares-v-corporate-exile-wakako-okada",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
-      "firstPlaceCount": 0,
-      "top8Count": 1,
-      "avgPlacing": 4,
+      "avgPlacing": 7,
       "colors": [
         "Blue",
         "Yellow"
       ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/rogue-amendiares-v-corporate-exile-wakako-okada"
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/river-ward-rogue-amendiares-v-corporate-exile"
     },
     {
       "name": "dexter deshawn / hanako arasaka / jackie welles: mama's favorite",
       "slug": "dexter-deshawn-hanako-arasaka-jackie-welles-mama's-favorite",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -349,7 +301,7 @@
       "slug": "padre-sasha-yakovleva-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -365,7 +317,7 @@
       "slug": "adam-smasher-dexter-deshawn-river-ward",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -381,7 +333,7 @@
       "slug": "jackie-welles-pour-one-out-for-me-river-ward-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -397,8 +349,8 @@
       "slug": "jackie-welles-pour-one-out-for-me-rogue-amendiares-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 6,
@@ -413,7 +365,7 @@
       "slug": "dum-dum-river-ward-rogue-amendiares",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -428,7 +380,7 @@
       "slug": "jackie-welles-pour-one-out-for-me-judy-álvarez-muamar-reyes",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -440,12 +392,108 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/jackie-welles-pour-one-out-for-me-judy-%C3%A1lvarez-muamar-reyes"
     },
     {
+      "name": "goro takemura: hands unclean / hanako arasaka / v: corporate exile",
+      "slug": "goro-takemura-hands-unclean-hanako-arasaka-v-corporate-exile",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 2,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-hands-unclean-hanako-arasaka-v-corporate-exile"
+    },
+    {
+      "name": "goro takemura: hands unclean / jackie welles: mama's favorite / v: streetkid",
+      "slug": "goro-takemura-hands-unclean-jackie-welles-mama's-favorite-v-streetkid",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 12,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-hands-unclean-jackie-welles-mama's-favorite-v-streetkid"
+    },
+    {
+      "name": "dum dum / evelyn parker / river ward",
+      "slug": "dum-dum-evelyn-parker-river-ward",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 16,
+      "colors": [
+        "Blue",
+        "Yellow"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/dum-dum-evelyn-parker-river-ward"
+    },
+    {
+      "name": "dexter deshawn / jackie welles: mama's favorite / v: streetkid",
+      "slug": "dexter-deshawn-jackie-welles-mama's-favorite-v-streetkid",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 19,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/dexter-deshawn-jackie-welles-mama's-favorite-v-streetkid"
+    },
+    {
+      "name": "dexter deshawn / goro takemura: hands unclean / padre",
+      "slug": "dexter-deshawn-goro-takemura-hands-unclean-padre",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 23,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/dexter-deshawn-goro-takemura-hands-unclean-padre"
+    },
+    {
+      "name": "goro takemura: vengeful bodyguard / sasha yakovleva / v: corporate exile",
+      "slug": "goro-takemura-vengeful-bodyguard-sasha-yakovleva-v-corporate-exile",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 24,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-vengeful-bodyguard-sasha-yakovleva-v-corporate-exile"
+    },
+    {
       "name": "dexter deshawn / judy álvarez / v: streetkid",
       "slug": "dexter-deshawn-judy-álvarez-v-streetkid",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 8,
@@ -460,7 +508,7 @@
       "slug": "adam-smasher-hanako-arasaka-johnny-silverhand",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -476,7 +524,7 @@
       "slug": "muamar-reyes-river-ward-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -492,7 +540,7 @@
       "slug": "dum-dum-johnny-silverhand-river-ward",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -508,7 +556,7 @@
       "slug": "johnny-silverhand-kerry-eurodyne-royce",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -520,27 +568,12 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/johnny-silverhand-kerry-eurodyne-royce"
     },
     {
-      "name": "jackie welles: pour one out for me / judy álvarez / v: corporate exile",
-      "slug": "jackie-welles-pour-one-out-for-me-judy-álvarez-v-corporate-exile",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 18,
-      "colors": [
-        "Blue"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/jackie-welles-pour-one-out-for-me-judy-%C3%A1lvarez-v-corporate-exile"
-    },
-    {
       "name": "hanako arasaka / jackie welles: mama's favorite / v: corporate exile",
       "slug": "hanako-arasaka-jackie-welles-mama's-favorite-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 5,
@@ -555,8 +588,8 @@
       "slug": "alt-cunningham-judy-álvarez-v-corporate-exile",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 8,
@@ -570,8 +603,8 @@
       "slug": "goro-takemura-hands-unclean-jackie-welles-mama's-favorite-muamar-reyes",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 6,
@@ -586,8 +619,8 @@
       "slug": "alt-cunningham-judy-álvarez-v-streetkid",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 1.59,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
       "firstPlaceCount": 0,
       "top8Count": 1,
       "avgPlacing": 7,
@@ -602,7 +635,7 @@
       "slug": "adam-smasher-johnny-silverhand-muamar-reyes",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -614,27 +647,11 @@
       "url": "https://deckodex.com/cyberpunk/meta/MS01/adam-smasher-johnny-silverhand-muamar-reyes"
     },
     {
-      "name": "river ward / rogue amendiares / v: corporate exile",
-      "slug": "river-ward-rogue-amendiares-v-corporate-exile",
-      "tier": "Fringe",
-      "deckCount": 1,
-      "metaSharePct": 0.84,
-      "topCutSharePct": 0,
-      "firstPlaceCount": 0,
-      "top8Count": 0,
-      "avgPlacing": 13,
-      "colors": [
-        "Blue",
-        "Yellow"
-      ],
-      "url": "https://deckodex.com/cyberpunk/meta/MS01/river-ward-rogue-amendiares-v-corporate-exile"
-    },
-    {
       "name": "goro takemura: vengeful bodyguard / judy álvarez / sasha yakovleva",
       "slug": "goro-takemura-vengeful-bodyguard-judy-álvarez-sasha-yakovleva",
       "tier": "Fringe",
       "deckCount": 1,
-      "metaSharePct": 0.84,
+      "metaSharePct": 0.69,
       "topCutSharePct": 0,
       "firstPlaceCount": 0,
       "top8Count": 0,
@@ -644,6 +661,85 @@
         "Green"
       ],
       "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-vengeful-bodyguard-judy-%C3%A1lvarez-sasha-yakovleva"
+    },
+    {
+      "name": "hanako arasaka / royce / v: streetkid",
+      "slug": "hanako-arasaka-royce-v-streetkid",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 21,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/hanako-arasaka-royce-v-streetkid"
+    },
+    {
+      "name": "goro takemura: vengeful bodyguard / panam palmer / v: corporate exile",
+      "slug": "goro-takemura-vengeful-bodyguard-panam-palmer-v-corporate-exile",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 22,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/goro-takemura-vengeful-bodyguard-panam-palmer-v-corporate-exile"
+    },
+    {
+      "name": "muamar reyes / river ward / rogue amendiares",
+      "slug": "muamar-reyes-river-ward-rogue-amendiares",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 0,
+      "firstPlaceCount": 0,
+      "top8Count": 0,
+      "avgPlacing": 11,
+      "colors": [
+        "Yellow"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/muamar-reyes-river-ward-rogue-amendiares"
+    },
+    {
+      "name": "dexter deshawn / goro takemura: hands unclean / jackie welles: mama's favorite",
+      "slug": "dexter-deshawn-goro-takemura-hands-unclean-jackie-welles-mama's-favorite",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 3,
+      "colors": [
+        "Red",
+        "Green"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/dexter-deshawn-goro-takemura-hands-unclean-jackie-welles-mama's-favorite"
+    },
+    {
+      "name": "rogue amendiares / v: corporate exile / wakako okada",
+      "slug": "rogue-amendiares-v-corporate-exile-wakako-okada",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 0.69,
+      "topCutSharePct": 1.43,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 4,
+      "colors": [
+        "Blue",
+        "Yellow"
+      ],
+      "url": "https://deckodex.com/cyberpunk/meta/MS01/rogue-amendiares-v-corporate-exile-wakako-okada"
     }
   ]
 }

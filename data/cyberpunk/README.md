@@ -4,7 +4,7 @@ Updated weekly from [Cyberpunk TCG on Deckodex](https://deckodex.com/cyberpunk) 
 
 - **Cards:** 153
 - **Sets:** 3
-- **Latest Meta:** MS01 (119 decks)
+- **Latest Meta:** MS01 (144 decks)
 - **API:** `https://deckodex.com/api/v1/cyberpunk/cards`
 
 ## Files
