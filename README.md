@@ -4,6 +4,7 @@
 [![JSR](https://jsr.io/badges/@deckodex/tcg-data)](https://jsr.io/@deckodex/tcg-data)
 [![PyPI](https://img.shields.io/pypi/v/deckodex?label=PyPI&color=3775a9)](https://pypi.org/project/deckodex/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Deckodex%2Ftcg--cards-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Deckodex/tcg-cards)
+[![Kaggle](https://img.shields.io/badge/Kaggle-tcg--card--database-20beff?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/marko507/tcg-card-database)
 [![API](https://img.shields.io/badge/API-deckodex.com%2Fdevelopers-f59e0b)](https://deckodex.com/developers)
 
 Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for the games on [Deckodex](https://deckodex.com).
@@ -17,6 +18,7 @@ Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for
 | **JSR** | [@deckodex/tcg-data](https://jsr.io/@deckodex/tcg-data) | `npx jsr add @deckodex/tcg-data` |
 | **PyPI** | [deckodex](https://pypi.org/project/deckodex/) | `pip install deckodex` |
 | **Hugging Face** | [Deckodex/tcg-cards](https://huggingface.co/datasets/Deckodex/tcg-cards) | `load_dataset("Deckodex/tcg-cards", "cyberpunk", split="cards")` |
+| **Kaggle** | [marko507/tcg-card-database](https://www.kaggle.com/datasets/marko507/tcg-card-database) | `kaggle datasets download -d marko507/tcg-card-database` |
 | **jsDelivr CDN** | [cdn.jsdelivr.net](https://cdn.jsdelivr.net/npm/@deckodex/tcg-data/data/games.json) | Direct JSON from browser or edge workers |
 
 ## Supported Games (3)
