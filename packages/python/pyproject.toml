@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deckodex"
+version = "0.1.0"
+description = "Zero-dependency typed Python client for the Deckodex Public TCG API (Cyberpunk TCG, Gundam Card Game, Naruto Card Game, and future games)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Deckodex", email = "hello@deckodex.com" }]
+keywords = [
+  "tcg",
+  "trading-card-game",
+  "cyberpunk-tcg",
+  "gundam-card-game",
+  "naruto-card-game",
+  "deckodex",
+  "tcg-api",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Games/Entertainment",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://deckodex.com/developers"
+Documentation = "https://deckodex.com/developers"
+Repository = "https://github.com/deckodex/tcg-data"
+Issues = "https://github.com/deckodex/tcg-data/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deckodex"]

@@ -1,0 +1,81 @@
+name: Sync TCG data
+
+on:
+  schedule:
+    # Mondays 06:00 UTC — right after weekly meta snapshots & spoiler updates
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - run: npm ci
+      - run: npm run sync
+      - run: npm run build
+      - run: npm test
+
+      - name: Check for dataset changes
+        id: diff
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard data/)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Bump patch version for npm snapshot
+        if: steps.diff.outputs.changed == 'true' && secrets.NPM_TOKEN != ''
+        run: npm version patch --no-git-tag-version
+
+      - name: Commit & push updated snapshots
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "deckodex-bot"
+          git config user.email "bot@deckodex.com"
+          git add data/ README.md huggingface/README.md package.json package-lock.json
+          git commit -m "chore(data): weekly sync $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Publish updated @deckodex/tcg-data to npm
+        if: steps.diff.outputs.changed == 'true' && secrets.NPM_TOKEN != ''
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public
+
+      - name: Sync Hugging Face dataset
+        if: steps.diff.outputs.changed == 'true' && secrets.HF_TOKEN != ''
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 -m pip install --quiet huggingface_hub
+          python3 scripts/sync-hf.py deckodex/tcg-cards
+
+      - name: Sync Kaggle dataset (optional)
+        if: steps.diff.outputs.changed == 'true' && secrets.KAGGLE_USERNAME != '' && secrets.KAGGLE_KEY != ''
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          python3 -m pip install --quiet kaggle
+          mkdir -p /tmp/kaggle-bundle
+          cp kaggle/dataset-metadata.json /tmp/kaggle-bundle/
+          cp data/games.json /tmp/kaggle-bundle/
+          for d in data/*/; do
+            game=$(basename "$d")
+            cp "$d/cards.csv" "/tmp/kaggle-bundle/${game}-cards.csv"
+            cp "$d/cards.json" "/tmp/kaggle-bundle/${game}-cards.json"
+            [ -f "$d/sets.json" ] && cp "$d/sets.json" "/tmp/kaggle-bundle/${game}-sets.json" || true
+            [ -f "$d/meta.json" ] && cp "$d/meta.json" "/tmp/kaggle-bundle/${game}-meta.json" || true
+          done
+          kaggle datasets version -p /tmp/kaggle-bundle -m "Weekly sync $(date -u +%Y-%m-%d)" --dir-mode zip

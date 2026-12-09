@@ -1,0 +1,227 @@
+{
+  "version": "v1",
+  "attribution": "Served by Deckodex (https://deckodex.com/developers). Card names, game text and art belong to their respective publishers.",
+  "game": "gundam",
+  "format": "GD06",
+  "availableFormats": [
+    "GD06",
+    "GD05",
+    "GD04",
+    "GD03",
+    "GD02",
+    "GD01"
+  ],
+  "snapshotDate": "2026-12-08",
+  "deckTotal": 62,
+  "url": "https://deckodex.com/gundam/meta/GD06",
+  "archetypes": [
+    {
+      "name": "strike freedom gundam",
+      "slug": "strike-freedom-gundam",
+      "tier": "S",
+      "deckCount": 23,
+      "metaSharePct": 37.1,
+      "topCutSharePct": 37.1,
+      "firstPlaceCount": 3,
+      "top8Count": 23,
+      "avgPlacing": 4.43,
+      "colors": [
+        "Blue",
+        "White"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/strike-freedom-gundam"
+    },
+    {
+      "name": "shining gundam",
+      "slug": "shining-gundam",
+      "tier": "S",
+      "deckCount": 11,
+      "metaSharePct": 17.74,
+      "topCutSharePct": 17.74,
+      "firstPlaceCount": 2,
+      "top8Count": 11,
+      "avgPlacing": 3.45,
+      "colors": [
+        "Red",
+        "White"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/shining-gundam"
+    },
+    {
+      "name": "nu gundam",
+      "slug": "nu-gundam",
+      "tier": "S",
+      "deckCount": 8,
+      "metaSharePct": 12.9,
+      "topCutSharePct": 12.9,
+      "firstPlaceCount": 2,
+      "top8Count": 8,
+      "avgPlacing": 3,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/nu-gundam"
+    },
+    {
+      "name": "zz gundam",
+      "slug": "zz-gundam",
+      "tier": "A",
+      "deckCount": 4,
+      "metaSharePct": 6.45,
+      "topCutSharePct": 6.45,
+      "firstPlaceCount": 0,
+      "top8Count": 4,
+      "avgPlacing": 4.75,
+      "colors": [
+        "Red",
+        "White"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/zz-gundam"
+    },
+    {
+      "name": "sazabi",
+      "slug": "sazabi",
+      "tier": "A",
+      "deckCount": 4,
+      "metaSharePct": 6.45,
+      "topCutSharePct": 6.45,
+      "firstPlaceCount": 1,
+      "top8Count": 4,
+      "avgPlacing": 3.5,
+      "colors": [
+        "Green",
+        "Purple"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/sazabi"
+    },
+    {
+      "name": "gundam barbatos 1st form",
+      "slug": "gundam-barbatos-1st-form",
+      "tier": "B",
+      "deckCount": 3,
+      "metaSharePct": 4.84,
+      "topCutSharePct": 4.84,
+      "firstPlaceCount": 0,
+      "top8Count": 3,
+      "avgPlacing": 6.67,
+      "colors": [
+        "Blue",
+        "Purple"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/gundam-barbatos-1st-form"
+    },
+    {
+      "name": "gquuuuuux",
+      "slug": "gquuuuuux",
+      "tier": "B",
+      "deckCount": 2,
+      "metaSharePct": 3.23,
+      "topCutSharePct": 3.23,
+      "firstPlaceCount": 0,
+      "top8Count": 2,
+      "avgPlacing": 5.5,
+      "colors": [
+        "Blue",
+        "Purple"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/gquuuuuux"
+    },
+    {
+      "name": "char's zaku ⅱ",
+      "slug": "char's-zaku-ⅱ",
+      "tier": "B",
+      "deckCount": 2,
+      "metaSharePct": 3.23,
+      "topCutSharePct": 3.23,
+      "firstPlaceCount": 0,
+      "top8Count": 2,
+      "avgPlacing": 3,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/char's-zaku-%E2%85%B1"
+    },
+    {
+      "name": "destiny gundam",
+      "slug": "destiny-gundam",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 1.61,
+      "topCutSharePct": 1.61,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 3,
+      "colors": [
+        "White",
+        "Purple"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/destiny-gundam"
+    },
+    {
+      "name": "akatsuki",
+      "slug": "akatsuki",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 1.61,
+      "topCutSharePct": 1.61,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 4,
+      "colors": [
+        "Blue",
+        "Red"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/akatsuki"
+    },
+    {
+      "name": "unicorn gundam 02 banshee",
+      "slug": "unicorn-gundam-02-banshee",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 1.61,
+      "topCutSharePct": 1.61,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 5,
+      "colors": [
+        "Blue",
+        "Red"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/unicorn-gundam-02-banshee"
+    },
+    {
+      "name": "wing gundam zero",
+      "slug": "wing-gundam-zero",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 1.61,
+      "topCutSharePct": 1.61,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 3,
+      "colors": [
+        "Green",
+        "White"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/wing-gundam-zero"
+    },
+    {
+      "name": "gundam",
+      "slug": "gundam",
+      "tier": "Fringe",
+      "deckCount": 1,
+      "metaSharePct": 1.61,
+      "topCutSharePct": 1.61,
+      "firstPlaceCount": 0,
+      "top8Count": 1,
+      "avgPlacing": 4,
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "url": "https://deckodex.com/gundam/meta/GD06/gundam"
+    }
+  ]
+}

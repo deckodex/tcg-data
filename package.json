@@ -1,0 +1,68 @@
+{
+  "name": "@deckodex/tcg-data",
+  "version": "0.1.0",
+  "description": "Typed client and open JSON snapshots for Cyberpunk TCG, Gundam Card Game, Naruto Card Game and every future TCG on Deckodex.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://deckodex.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deckodex/tcg-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deckodex/tcg-data/issues"
+  },
+  "keywords": [
+    "tcg",
+    "trading-card-game",
+    "cyberpunk-tcg",
+    "gundam-card-game",
+    "gundam-tcg",
+    "naruto-card-game",
+    "deckodex",
+    "card-database",
+    "tcg-api",
+    "tcg-dataset"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    },
+    "./games.json": "./data/games.json",
+    "./data/*": "./data/*",
+    "./gundam/cards.json": "./data/gundam/cards.json",
+    "./gundam/sets.json": "./data/gundam/sets.json",
+    "./gundam/meta.json": "./data/gundam/meta.json",
+    "./cyberpunk/cards.json": "./data/cyberpunk/cards.json",
+    "./cyberpunk/sets.json": "./data/cyberpunk/sets.json",
+    "./cyberpunk/meta.json": "./data/cyberpunk/meta.json",
+    "./naruto/cards.json": "./data/naruto/cards.json"
+  },
+  "files": [
+    "dist",
+    "data/**/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

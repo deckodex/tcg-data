@@ -1,0 +1,37 @@
+{
+  "version": "v1",
+  "attribution": "Served by Deckodex (https://deckodex.com/developers). Card names, game text and art belong to their respective publishers.",
+  "games": [
+    {
+      "id": "gundam",
+      "name": "Gundam Card Game",
+      "unreleased": false,
+      "url": "https://deckodex.com/gundam",
+      "endpoints": {
+        "cards": "https://deckodex.com/api/v1/gundam/cards",
+        "sets": "https://deckodex.com/api/v1/gundam/sets",
+        "meta": "https://deckodex.com/api/v1/gundam/meta"
+      }
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk TCG",
+      "unreleased": false,
+      "url": "https://deckodex.com/cyberpunk",
+      "endpoints": {
+        "cards": "https://deckodex.com/api/v1/cyberpunk/cards",
+        "sets": "https://deckodex.com/api/v1/cyberpunk/sets",
+        "meta": "https://deckodex.com/api/v1/cyberpunk/meta"
+      }
+    },
+    {
+      "id": "naruto",
+      "name": "Naruto Card Game",
+      "unreleased": true,
+      "url": "https://deckodex.com/naruto",
+      "endpoints": {
+        "cards": "https://deckodex.com/api/v1/naruto/cards"
+      }
+    }
+  ]
+}

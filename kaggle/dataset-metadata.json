@@ -1,0 +1,16 @@
+{
+  "title": "Deckodex Open TCG Card Database (Cyberpunk, Gundam, Naruto)",
+  "id": "deckodex/tcg-card-database",
+  "licenses": [{ "name": "MIT" }],
+  "subtitle": "Weekly-synced CSV and JSON card catalogs, sets and tournament meta snapshots from deckodex.com/developers",
+  "description": "Open, automatically updated trading card game datasets maintained by Deckodex (https://deckodex.com/developers). Includes full card catalogs (JSON, CSV, JSONL), set registries and tournament meta tier-list snapshots across Cyberpunk TCG, Gundam Card Game, Naruto Card Game, and every future game added to Deckodex.",
+  "keywords": [
+    "games",
+    "trading card games",
+    "cyberpunk",
+    "gundam",
+    "naruto",
+    "json",
+    "csv"
+  ]
+}

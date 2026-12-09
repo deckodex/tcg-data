@@ -1,0 +1,184 @@
+{
+  "version": "v1",
+  "attribution": "Served by Deckodex (https://deckodex.com/developers). Card names, game text and art belong to their respective publishers.",
+  "game": "gundam",
+  "count": 22,
+  "sets": [
+    {
+      "code": "GD01",
+      "name": "Newtype Rising",
+      "type": "booster",
+      "releaseDate": "2025-07-01",
+      "cardCount": 130,
+      "url": "https://deckodex.com/gundam/set/gd01"
+    },
+    {
+      "code": "GD02",
+      "name": "Dual Impact",
+      "type": "booster",
+      "releaseDate": "2025-10-22",
+      "cardCount": 130,
+      "url": "https://deckodex.com/gundam/set/gd02"
+    },
+    {
+      "code": "GD03",
+      "name": "Steel Requiem",
+      "type": "booster",
+      "releaseDate": "2026-01-28",
+      "cardCount": 132,
+      "url": "https://deckodex.com/gundam/set/gd03"
+    },
+    {
+      "code": "GD04",
+      "name": "Phantom Aria",
+      "type": "booster",
+      "releaseDate": "2026-04-22",
+      "cardCount": 130,
+      "url": "https://deckodex.com/gundam/set/gd04"
+    },
+    {
+      "code": "GD05",
+      "name": "Freedom Ascension",
+      "type": "booster",
+      "releaseDate": "2026-07-24",
+      "cardCount": 130,
+      "url": "https://deckodex.com/gundam/set/gd05"
+    },
+    {
+      "code": "GD06",
+      "name": "Stardust Trails",
+      "type": "booster",
+      "releaseDate": "2026-10-30",
+      "cardCount": 130,
+      "url": "https://deckodex.com/gundam/set/gd06"
+    },
+    {
+      "code": "ST01",
+      "name": "Heroic Beginnings",
+      "type": "starter",
+      "releaseDate": "2025-07-01",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st01"
+    },
+    {
+      "code": "ST02",
+      "name": "Wings of Advance",
+      "type": "starter",
+      "releaseDate": "2025-07-01",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st02"
+    },
+    {
+      "code": "ST03",
+      "name": "Zeon's Rush",
+      "type": "starter",
+      "releaseDate": "2025-07-01",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st03"
+    },
+    {
+      "code": "ST04",
+      "name": "SEED Strike",
+      "type": "starter",
+      "releaseDate": "2025-10-22",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st04"
+    },
+    {
+      "code": "ST05",
+      "name": "Iron Bloom",
+      "type": "starter",
+      "releaseDate": "2025-10-22",
+      "cardCount": 15,
+      "url": "https://deckodex.com/gundam/set/st05"
+    },
+    {
+      "code": "ST06",
+      "name": "Clan Unity",
+      "type": "starter",
+      "releaseDate": "2026-01-28",
+      "cardCount": 15,
+      "url": "https://deckodex.com/gundam/set/st06"
+    },
+    {
+      "code": "ST07",
+      "name": "Celestial Drive",
+      "type": "starter",
+      "releaseDate": "2026-01-28",
+      "cardCount": 15,
+      "url": "https://deckodex.com/gundam/set/st07"
+    },
+    {
+      "code": "ST08",
+      "name": "Flash of Radiance",
+      "type": "starter",
+      "releaseDate": "2026-01-28",
+      "cardCount": 15,
+      "url": "https://deckodex.com/gundam/set/st08"
+    },
+    {
+      "code": "ST09",
+      "name": "Destiny Ignition",
+      "type": "starter",
+      "releaseDate": "2026-04-22",
+      "cardCount": 10,
+      "url": "https://deckodex.com/gundam/set/st09"
+    },
+    {
+      "code": "ST10",
+      "name": "Generation Pulse",
+      "type": "starter",
+      "releaseDate": "2026-06-26",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st10"
+    },
+    {
+      "code": "ST11",
+      "name": "Aquatic Assault",
+      "type": "starter",
+      "releaseDate": "2026-09-25",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st11"
+    },
+    {
+      "code": "ST12",
+      "name": "Raging Onslaught",
+      "type": "starter",
+      "releaseDate": "2026-09-25",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st12"
+    },
+    {
+      "code": "ST13",
+      "name": "Silent Barrage",
+      "type": "starter",
+      "releaseDate": "2026-09-25",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st13"
+    },
+    {
+      "code": "ST14",
+      "name": "Heavy Dominion",
+      "type": "starter",
+      "releaseDate": "2026-09-25",
+      "cardCount": 16,
+      "url": "https://deckodex.com/gundam/set/st14"
+    },
+    {
+      "code": "EB01",
+      "name": "Eternal Nexus",
+      "type": "extra",
+      "releaseDate": "2026-06-26",
+      "cardCount": 90,
+      "url": "https://deckodex.com/gundam/set/eb01"
+    },
+    {
+      "code": "SC01",
+      "name": "Freedom Ascension Box",
+      "type": "extra",
+      "releaseDate": "2026-07-24",
+      "cardCount": 51,
+      "url": "https://deckodex.com/gundam/set/sc01"
+    }
+  ]
+}
