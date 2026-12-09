@@ -74,14 +74,15 @@ jobs:
       - name: Sync Kaggle dataset (optional)
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
-          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+          if [ -z "$KAGGLE_API_TOKEN" ] && { [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; }; then
             echo "Kaggle secrets not configured; skipping Kaggle sync"
             exit 0
           fi
-          python3 -m pip install --quiet kaggle
+          python3 -m pip install --quiet --upgrade kaggle
           mkdir -p /tmp/kaggle-bundle
           cp kaggle/dataset-metadata.json /tmp/kaggle-bundle/
           cp data/games.json /tmp/kaggle-bundle/
@@ -92,4 +93,11 @@ jobs:
             [ -f "$d/sets.json" ] && cp "$d/sets.json" "/tmp/kaggle-bundle/${game}-sets.json" || true
             [ -f "$d/meta.json" ] && cp "$d/meta.json" "/tmp/kaggle-bundle/${game}-meta.json" || true
           done
-          kaggle datasets version -p /tmp/kaggle-bundle -m "Weekly sync $(date -u +%Y-%m-%d)" --dir-mode zip
+          DATASET_ID=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("kaggle/dataset-metadata.json","utf8")).id)')
+          STATUS=$(kaggle datasets status "$DATASET_ID" 2>&1 || true)
+          echo "Kaggle status check: $STATUS"
+          if echo "$STATUS" | grep -qiE 'ready|pending'; then
+            kaggle datasets version -p /tmp/kaggle-bundle -m "Weekly sync $(date -u +%Y-%m-%d)" --dir-mode zip
+          else
+            kaggle datasets create -p /tmp/kaggle-bundle --public --dir-mode zip
+          fi

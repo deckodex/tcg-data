@@ -1,15 +1,12 @@
 {
-  "title": "Deckodex Open TCG Card Database (Cyberpunk, Gundam, Naruto)",
-  "id": "deckodex/tcg-card-database",
-  "licenses": [{ "name": "MIT" }],
-  "subtitle": "Weekly-synced CSV and JSON card catalogs, sets and tournament meta snapshots from deckodex.com/developers",
-  "description": "Open, automatically updated trading card game datasets maintained by Deckodex (https://deckodex.com/developers). Includes full card catalogs (JSON, CSV, JSONL), set registries and tournament meta tier-list snapshots across Cyberpunk TCG, Gundam Card Game, Naruto Card Game, and every future game added to Deckodex.",
+  "title": "Deckodex Open TCG Card Database",
+  "id": "marko507/tcg-card-database",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "subtitle": "Weekly CSV and JSON card catalogs, sets and meta snapshots from Deckodex",
+  "description": "Open, weekly-updated trading card game datasets maintained by Deckodex (https://deckodex.com/developers) and mirrored from https://github.com/deckodex/tcg-data.\n\nIncludes full card catalogs (CSV and JSON), set registries, and tournament meta tier-list snapshots across Gundam Card Game, Cyberpunk TCG, Naruto Card Game, and every new game added to Deckodex.\n\n### Included files\n- `games.json`: index of all active games and API endpoints\n- `<game>-cards.csv` / `<game>-cards.json`: card catalogs with stats, rarities, printings, and canonical Deckodex URLs\n- `<game>-sets.json`: set lists, release dates, and card counts\n- `<game>-meta.json`: latest tournament deck counts and tier snapshots\n\n### Public API & SDKs\n- Public JSON API (no key, CORS *): https://deckodex.com/developers\n- TypeScript / JS (`@deckodex/tcg-data` on npm & JSR) and Python (`deckodex` on PyPI)\n- Hugging Face Datasets: https://huggingface.co/datasets/Deckodex/tcg-cards\n\nUnofficial fan-maintained datasets. Please link back to Deckodex when publishing apps, bots, or analyses built on this data.",
   "keywords": [
     "games",
-    "trading card games",
-    "cyberpunk",
-    "gundam",
-    "naruto",
+    "tabular",
     "json",
     "csv"
   ]
