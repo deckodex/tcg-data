@@ -47,8 +47,8 @@ Structured card catalogs for every trading card game tracked on **[Deckodex](htt
 ```python
 from datasets import load_dataset
 
-cyberpunk = load_dataset("deckodex/tcg-cards", "cyberpunk", split="cards")
-gundam = load_dataset("deckodex/tcg-cards", "gundam", split="cards")
+cyberpunk = load_dataset("Deckodex/tcg-cards", "cyberpunk", split="cards")
+gundam = load_dataset("Deckodex/tcg-cards", "gundam", split="cards")
 ```
 
 ## Attribution & Notice

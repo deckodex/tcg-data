@@ -14,7 +14,7 @@ from pathlib import Path
 from huggingface_hub import HfApi
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO_ID = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("HF_DATASET_REPO", "deckodex/tcg-cards")
+REPO_ID = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("HF_DATASET_REPO", "Deckodex/tcg-cards")
 
 
 def main() -> None:

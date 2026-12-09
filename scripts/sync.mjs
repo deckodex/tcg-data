@@ -172,7 +172,7 @@ Open, automatically updated JSON, CSV, and JSONL datasets plus zero-bloat TypeSc
 
 - **API Documentation:** [${BASE_URL}/developers](${BASE_URL}/developers)
 - **Live Discovery Endpoint:** \`${BASE_URL}/api/v1/games\` (no key, \`CORS: *\`, cached hourly)
-- **npm:** \`@deckodex/tcg-data\` · **JSR:** \`@deckodex/tcg-data\` · **PyPI:** \`deckodex\` · **Hugging Face:** \`deckodex/tcg-cards\`
+- **npm:** \`@deckodex/tcg-data\` · **JSR:** \`@deckodex/tcg-data\` · **PyPI:** \`deckodex\` · **Hugging Face:** \`Deckodex/tcg-cards\`
 
 ## Supported Games (${games.length})
 
@@ -288,8 +288,8 @@ ${tableRows}
 \`\`\`python
 from datasets import load_dataset
 
-cyberpunk = load_dataset("deckodex/tcg-cards", "cyberpunk", split="cards")
-gundam = load_dataset("deckodex/tcg-cards", "gundam", split="cards")
+cyberpunk = load_dataset("Deckodex/tcg-cards", "cyberpunk", split="cards")
+gundam = load_dataset("Deckodex/tcg-cards", "gundam", split="cards")
 \`\`\`
 
 ## Attribution & Notice

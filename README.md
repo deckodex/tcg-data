@@ -4,7 +4,7 @@ Open, automatically updated JSON, CSV, and JSONL datasets plus zero-bloat TypeSc
 
 - **API Documentation:** [https://deckodex.com/developers](https://deckodex.com/developers)
 - **Live Discovery Endpoint:** `https://deckodex.com/api/v1/games` (no key, `CORS: *`, cached hourly)
-- **npm:** `@deckodex/tcg-data` · **JSR:** `@deckodex/tcg-data` · **PyPI:** `deckodex` · **Hugging Face:** `deckodex/tcg-cards`
+- **npm:** `@deckodex/tcg-data` · **JSR:** `@deckodex/tcg-data` · **PyPI:** `deckodex` · **Hugging Face:** `Deckodex/tcg-cards`
 
 ## Supported Games (3)
 
