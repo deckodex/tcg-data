@@ -1,10 +1,23 @@
 # Deckodex Open TCG Data & SDK
 
+[![npm](https://img.shields.io/npm/v/%40deckodex%2Ftcg-data?label=npm&color=cb3837)](https://www.npmjs.com/package/@deckodex/tcg-data)
+[![JSR](https://jsr.io/badges/@deckodex/tcg-data)](https://jsr.io/@deckodex/tcg-data)
+[![PyPI](https://img.shields.io/pypi/v/deckodex?label=PyPI&color=3775a9)](https://pypi.org/project/deckodex/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Deckodex%2Ftcg--cards-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Deckodex/tcg-cards)
+[![API](https://img.shields.io/badge/API-deckodex.com%2Fdevelopers-f59e0b)](https://deckodex.com/developers)
+
 Open, automatically updated JSON, CSV, and JSONL datasets plus zero-bloat TypeScript (npm / JSR) and Python (PyPI) clients for every trading card game on **[Deckodex](https://deckodex.com)**.
 
-- **API Documentation:** [https://deckodex.com/developers](https://deckodex.com/developers)
-- **Live Discovery Endpoint:** `https://deckodex.com/api/v1/games` (no key, `CORS: *`, cached hourly)
-- **npm:** `@deckodex/tcg-data` · **JSR:** `@deckodex/tcg-data` · **PyPI:** `deckodex` · **Hugging Face:** `Deckodex/tcg-cards`
+### Packages & Mirrors
+
+| Channel | Link | Install / Usage |
+|---|---|---|
+| **Live REST API** | [deckodex.com/developers](https://deckodex.com/developers) | `GET https://deckodex.com/api/v1/games` (no key, `CORS: *`, hourly cache) |
+| **npm** | [@deckodex/tcg-data](https://www.npmjs.com/package/@deckodex/tcg-data) | `npm install @deckodex/tcg-data` |
+| **JSR** | [@deckodex/tcg-data](https://jsr.io/@deckodex/tcg-data) | `npx jsr add @deckodex/tcg-data` |
+| **PyPI** | [deckodex](https://pypi.org/project/deckodex/) | `pip install deckodex` |
+| **Hugging Face** | [Deckodex/tcg-cards](https://huggingface.co/datasets/Deckodex/tcg-cards) | `load_dataset("Deckodex/tcg-cards", "cyberpunk", split="cards")` |
+| **jsDelivr CDN** | [cdn.jsdelivr.net](https://cdn.jsdelivr.net/npm/@deckodex/tcg-data/data/games.json) | Direct JSON from browser or edge workers |
 
 ## Supported Games (3)
 
