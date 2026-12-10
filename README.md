@@ -5,6 +5,7 @@
 [![PyPI](https://img.shields.io/pypi/v/deckodex?label=PyPI&color=3775a9)](https://pypi.org/project/deckodex/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Deckodex%2Ftcg--cards-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Deckodex/tcg-cards)
 [![Kaggle](https://img.shields.io/badge/Kaggle-tcg--card--database-20beff?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/marko507/tcg-card-database)
+[![Postman](https://img.shields.io/badge/Postman-Deckodex%20API-ff6c37?logo=postman&logoColor=fff)](https://www.postman.com/deckodex/deckodex)
 [![API](https://img.shields.io/badge/API-deckodex.com%2Fdevelopers-f59e0b)](https://deckodex.com/developers)
 
 Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for the games on [Deckodex](https://deckodex.com).
@@ -14,6 +15,7 @@ Weekly JSON, CSV and JSONL card snapshots plus TypeScript and Python clients for
 | Channel | Link | Install / Usage |
 |---|---|---|
 | **REST API** | [deckodex.com/developers](https://deckodex.com/developers) | `GET https://deckodex.com/api/v1/games` (no key, `CORS: *`, hourly cache) |
+| **Postman** | [postman.com/deckodex/deckodex](https://www.postman.com/deckodex/deckodex) | Public collection imported from `/api/v1/openapi.json` |
 | **npm** | [@deckodex/tcg-data](https://www.npmjs.com/package/@deckodex/tcg-data) | `npm install @deckodex/tcg-data` |
 | **JSR** | [@deckodex/tcg-data](https://jsr.io/@deckodex/tcg-data) | `npx jsr add @deckodex/tcg-data` |
 | **PyPI** | [deckodex](https://pypi.org/project/deckodex/) | `pip install deckodex` |
